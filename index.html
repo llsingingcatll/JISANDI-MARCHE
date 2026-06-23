@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="集散地 JISANDI MARCHE，收錄台灣各地市集資訊，帶你找到最有溫度的市集體驗。">
+    <title>集散地 JISANDI MARCHE</title>
+
+    <!-- 自訂樣式 -->
+    <link rel="stylesheet" href="./css/Jisandi.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts：Shippori Mincho、Noto Serif TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Noto+Serif+TC:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Slick Carousel 輪播套件 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css"
+        integrity="sha512-17EgCFERpgZKcm0j0fEq1YCJuyAWdz9KUtv1EjVuaOz8pDnh/0nZxmU6BBXwaaxqoi9PQXnRWqlcDB027hgv9A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+
+<body>
+
+    <!-- Loading 畫面 -->
+    <div id="loader">
+        <div class="loader-logo">
+            <img src="./img/logo.jpg" alt="集散地 JISANDI MARCHE">
+        </div>
+        <div class="loader-icons">
+            <i class="bi bi-truck"></i>
+            <i class="bi bi-umbrella"></i>
+            <i class="bi bi-bag-heart"></i>
+            <i class="bi bi-music-note"></i>
+            <i class="bi bi-tree"></i>
+        </div>
+        <div class="loader-bar-wrap">
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- 頁面主體 -->
+    <div id="content" class="d-flex flex-column min-vh-100">
+
+        <!-- Hero -->
+        <section id="hero">
+            <div class="hero-slider">
+                <div><img src="./img/carousel1.jpg" alt="市集主視覺一"></div>
+                <div><img src="./img/carousel2.jpg" alt="市集主視覺二"></div>
+                <div><img src="./img/carousel3.jpg" alt="市集主視覺三"></div>
+            </div>
+            <div class="hero-text">
+                <p class="hero-en">JISANDI MARCHE</p>
+                <p class="hero-ja">集散地・台灣市集情報</p>
+            </div>
+            <a href="#main-nav" class="hero-scroll">Scroll down</a>
+        </section>
+
+        <!-- Navbar -->
+        <nav id="main-nav">
+            <div class="nav-main-row">
+                <a class="nav-logo" href="./index.html">
+                    <img src="./img/logo.jpg" alt="集散地首頁">
+                </a>
+                <ul class="nav-main-links">
+                    <li><a href=""><span class="nav-ja">最新消息</span><span class="nav-en">NEWS</span></a></li>
+                    <li><a href=""><span class="nav-ja">關於集散地</span><span class="nav-en">ABOUT US</span></a></li>
+                    <li><a href=""><span class="nav-ja">精選市集</span><span class="nav-en">MARKETS</span></a></li>
+                    <li><a href=""><span class="nav-ja">攤販介紹</span><span class="nav-en">VENDORS</span></a></li>
+                    <li><a href=""><span class="nav-ja">行事曆</span><span class="nav-en">SCHEDULE</span></a></li>
+                    <li><a href=""><span class="nav-ja">申請擺攤</span><span class="nav-en">JOIN US</span></a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- 最新市集資訊 -->
+        <section id="section-info" class="py-5">
+            <div class="container d-flex justify-content-center">
+                <div class="market-combined-card">
+
+                    <!-- 熊從左側探頭 -->
+                    <img src="./img/Hello.jpg" alt="" id="bear-peek" aria-hidden="true">
+
+                    <div class="row align-items-center g-4">
+                        <div class="col-12 col-md-5 d-flex justify-content-center">
+                            <div class="card-circle-images">
+                                <div class="circle-img large">
+                                    <img src="./img/bubble1.jpg" alt="市集花絮大圖">
+                                </div>
+                                <div class="circle-img small">
+                                    <img src="./img/bubble2.jpg" alt="市集花絮小圖">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-7">
+                            <div class="card-market-content">
+                                <p class="info-label">NEXT MARKET</p>
+                                <h2 class="info-title">最近一場市集</h2>
+                                <div class="info-divider"></div>
+                                <div class="info-meta">
+                                    <div class="info-meta-item">
+                                        <span class="info-meta-icon"><i class="bi bi-calendar3"></i></span>
+                                        <div>
+                                            <p class="info-meta-label">舉辦日期</p>
+                                            <p class="info-meta-value">2026 年 6 月 14 日（六）・15 日（日）</p>
+                                        </div>
+                                    </div>
+                                    <div class="info-meta-item">
+                                        <span class="info-meta-icon"><i class="bi bi-geo-alt"></i></span>
+                                        <div>
+                                            <p class="info-meta-label">舉辦地點</p>
+                                            <p class="info-meta-value">台北市中山區・中山公園廣場</p>
+                                        </div>
+                                    </div>
+                                    <div class="info-meta-item">
+                                        <span class="info-meta-icon"><i class="bi bi-clock"></i></span>
+                                        <div>
+                                            <p class="info-meta-label">開放時間</p>
+                                            <p class="info-meta-value">上午 10:00 ― 下午 5:00</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="info-desc">
+                                    不必特地安排，只是某個週末的午後，<br>
+                                    拐進市集，就遇見了一些值得的事。
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 主內容 -->
+        <main id="main-content">
+
+            <!-- 側邊快速索引 -->
+            <nav id="section-nav" aria-label="區塊快速索引">
+                <a href="#section1" class="section-nav-item active">
+                    <span class="nav-num">1</span>
+                    <span class="nav-label">吃</span>
+                </a>
+                <a href="#section2" class="section-nav-item">
+                    <span class="nav-num">2</span>
+                    <span class="nav-label">玩</span>
+                </a>
+                <a href="#section3" class="section-nav-item">
+                    <span class="nav-num">3</span>
+                    <span class="nav-label">學</span>
+                </a>
+            </nav>
+
+            <!-- 吃 -->
+            <section id="section1" class="report-section">
+                <div class="section-hero">
+                    <img src="./img/eating.jpg" alt="吃，是一種相遇">
+                    <div class="section-badge">
+                        <span class="badge-num">1</span>
+                        <span class="badge-title">吃，是一種相遇</span>
+                        <span class="badge-en">It enjoys eating</span>
+                    </div>
+                </div>
+                <div class="section-body container py-5">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <div class="report-card">
+                                <img src="./img/p2-1.jpg" alt="阿嬤的古早味傳統粿食">
+                                <h4 class="report-card-title mt-3">阿嬤的古早味</h4>
+                                <p class="report-card-text">用純手工製作的傳統粿食，每一口都是記憶裡外婆廚房的氣味，<br>在市集裡找回那份久違的溫度。</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="report-card">
+                                <img src="./img/p3.jpg" alt="島嶼咖啡手沖現煮">
+                                <h4 class="report-card-title mt-3">島嶼咖啡・手沖現煮</h4>
+                                <p class="report-card-text">來自台灣各產區的精品咖啡豆，由職人現場手沖，<br>讓每一杯都帶著土地的故事與海拔的風味。</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="report-card">
+                                <img src="./img/p4-1.jpg" alt="野菜農夫的午餐盒">
+                                <h4 class="report-card-title mt-3">野菜農夫的午餐盒</h4>
+                                <p class="report-card-text">早上從田裡現採，中午就出現在市集的餐盒裡。</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="report-card">
+                                <img src="./img/p5.jpg" alt="市集現炸炸物攤位">
+                                <h4 class="report-card-title mt-3">炸物・那個排隊也值得的香氣</h4>
+                                <p class="report-card-text">
+                                    還沒走到攤位，鼻子就先到了。現炸的雞排、地瓜球、鹽酥雞⋯⋯熱騰騰地裝進袋子，<br>站在市集角落吃掉，是市集裡最誠實的幸福。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 玩 -->
+            <section id="section2" class="report-section">
+                <div class="section-hero">
+                    <img src="./img/playing.jpg" alt="玩，在市集裡迷路">
+                    <div class="section-badge">
+                        <span class="badge-num">2</span>
+                        <span class="badge-title">玩，在市集裡迷路</span>
+                        <span class="badge-en">It enjoys playing</span>
+                    </div>
+                </div>
+                <div class="section-body container py-5">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-4">
+                            <div class="report-card">
+                                <img src="./img/p6.jpg" alt="手作陶器體驗">
+                                <h4 class="report-card-title mt-3">手作陶器・捏出你的樣子</h4>
+                                <p class="report-card-text">坐下來，把雙手放進泥土裡，讓直覺帶你做出一個獨一無二的器皿。</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="report-card">
+                                <img src="./img/p7.jpg" alt="植物染體驗">
+                                <h4 class="report-card-title mt-3">植物染・穿上一片葉子</h4>
+                                <p class="report-card-text">用台灣山林裡的植物，在布料上留下屬於你的顏色，帶一件只有你有的衣服回家。</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="report-card">
+                                <img src="./img/p8.jpg" alt="塔羅占卜攤位">
+                                <h4 class="report-card-title mt-3">塔羅占卜・今天的市集為你說點什麼</h4>
+                                <p class="report-card-text">
+                                    在人來人往的市集角落，<br>有一張小桌子、一副牌，和一個願意聽你說話的人。<br>抽一張牌，不是要預測未來，<br>只是讓自己停下來，聽聽內心在說什麼。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 學 -->
+            <section id="section3" class="report-section">
+                <div class="section-hero">
+                    <img src="./img/learning.jpg" alt="學，慢下來才看得見">
+                    <div class="section-badge">
+                        <span class="badge-num">3</span>
+                        <span class="badge-title">學，慢下來才看得見</span>
+                        <span class="badge-en">It enjoys learning</span>
+                    </div>
+                </div>
+                <div class="section-body container py-5">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <div class="report-card report-card-horizontal">
+                                <img src="./img/p9.jpg" alt="農夫介紹土地與作物">
+                                <div class="report-card-info">
+                                    <h4 class="report-card-title">農夫教你認識土地</h4>
+                                    <p class="report-card-text">蹲下來看那顆番茄的根，聽農夫說今年的雨水，<br>你才會知道一顆蔬菜走到你手上之前，經歷了多少個清晨。</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="report-card report-card-horizontal">
+                                <img src="./img/p11.jpg" alt="職人展示工具與手藝">
+                                <div class="report-card-info">
+                                    <h4 class="report-card-title">職人的工具與手</h4>
+                                    <p class="report-card-text">一把刨刀、一支畫筆、一雙繭化的手，<br>是幾十年練就的功夫。<br>看著職人工作，是最好的學習。</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="report-card report-card-horizontal">
+                                <img src="./img/p10.jpg" alt="小孩在市集學習食育">
+                                <div class="report-card-info">
+                                    <h4 class="report-card-title">小孩的第一堂市集課</h4>
+                                    <p class="report-card-text">讓孩子用零用錢買一顆農夫種的番茄，<br>是比任何課本都珍貴的食育教育。</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="report-card report-card-horizontal">
+                                <img src="./img/p12.jpg" alt="永續生活的實踐">
+                                <div class="report-card-info">
+                                    <h4 class="report-card-title">永續生活的第一步</h4>
+                                    <p class="report-card-text">自備袋子、選擇在地食材、認識製作者的名字，<br>這些小事加在一起，就是改變的開始。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 常見問題 -->
+            <section id="section-faq" class="py-5">
+                <div class="container">
+
+                    <div class="faq-header">
+                        <p class="faq-label">FAQ</p>
+                        <h2 class="faq-title">常見問題</h2>
+                        <div class="faq-divider"></div>
+                    </div>
+
+                    <div class="accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                    市集入場需要收費嗎？
+                                </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    入場完全免費，歡迎所有人自由進入逛逛。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                    如何申請擺攤？
+                                </button>
+                            </h3>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    請點選上方導覽列「申請擺攤」填寫報名表單，我們會在兩個工作天內以 Email 回覆審核結果。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                    現場有提供停車位嗎？
+                                </button>
+                            </h3>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    現場無專屬停車場，建議搭乘大眾運輸前往，或使用周邊收費停車場。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                    遇到下雨天會照常舉辦嗎？
+                                </button>
+                            </h3>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    市集為戶外活動，輕雨照常舉辦。若遇到颱風或極端天氣，將於活動前一天在官方 Instagram 公告最新消息。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                    可以帶寵物入場嗎？
+                                </button>
+                            </h3>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    歡迎攜帶友善寵物入場，請自備牽繩或外出袋，並隨時注意寵物的行為，以維護其他訪客的舒適體驗。
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <!-- 交通資訊與地圖 -->
+            <section id="section-map" class="py-5">
+                <div class="container">
+
+                    <div class="map-header">
+                        <p class="map-label">ACCESS</p>
+                        <h2 class="map-title">交通資訊</h2>
+                        <div class="map-divider"></div>
+                    </div>
+
+                    <div class="row g-4 align-items-center">
+
+                        <div class="col-12 col-md-5">
+                            <div class="map-info">
+                                <div class="map-info-item">
+                                    <i class="bi bi-geo-alt"></i>
+                                    <div>
+                                        <p class="map-info-label">地址</p>
+                                        <p class="map-info-value">台北市中山區中山公園廣場</p>
+                                    </div>
+                                </div>
+                                <div class="map-info-item">
+                                    <i class="bi bi-train-front"></i>
+                                    <div>
+                                        <p class="map-info-label">捷運</p>
+                                        <p class="map-info-value">中山站 2 號出口，步行約 5 分鐘</p>
+                                    </div>
+                                </div>
+                                <div class="map-info-item">
+                                    <i class="bi bi-bus-front"></i>
+                                    <div>
+                                        <p class="map-info-label">公車</p>
+                                        <p class="map-info-value">中山國中站下車，步行約 3 分鐘</p>
+                                    </div>
+                                </div>
+                                <div class="map-info-item">
+                                    <i class="bi bi-p-circle"></i>
+                                    <div>
+                                        <p class="map-info-label">停車</p>
+                                        <p class="map-info-value">建議搭乘大眾運輸，周邊有收費停車場</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-7">
+                            <div class="map-frame">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3614.5!2d121.5227!3d25.0529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a9704f6a5e3f%3A0x1!2z5Y-w5YyX5biC5Lit5bGx5Y2A5Lit5bGx5YWs5YaF!5e0!3m2!1szh-TW!2stw!4v1234567890"
+                                    width="100%" height="360" style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade" title="集散地市集地圖">
+                                </iframe>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 頁尾 -->
+        <footer id="site-footer" class="mt-auto">
+            <div class="container-fluid">
+                <div class="footer-top row py-5">
+
+                    <div class="col-12 col-md-4 mb-4 mb-md-0">
+                        <h5 class="footer-brand">集散地</h5>
+                        <p class="footer-desc mt-2">
+                            集散地是一個收錄台灣各地市集資訊的平台，<br>
+                            帶你找到最有溫度的市集體驗。
+                        </p>
+                    </div>
+
+                    <div class="col-12 col-md-4 mb-4 mb-md-0 text-center">
+                        <div class="footer-follow">
+                            <span class="follow-label">Follow Us</span>
+                            <span class="follow-line"></span>
+                            <div class="follow-icons">
+                                <a href="" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                                <a href="" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                                <a href="" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <h6 class="footer-heading">訂閱市集電子報</h6>
+                        <p class="footer-desc">掌握最新市集活動，不錯過任何精彩！</p>
+                        <form class="footer-form needs-validation" novalidate>
+                            <div class="input-group mt-3">
+                                <input type="email" class="form-control" id="footerEmail" name="email"
+                                    placeholder="請輸入 Email" required>
+                                <button class="btn footer-btn" type="submit">訂閱</button>
+                                <div class="invalid-feedback">請輸入正確的 Email 格式</div>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom row py-3">
+                    <div class="col-12 col-md-6 mb-2 mb-md-0">
+                        <p class="footer-copy">© 2026 集散地 JISANDI MARCHE. All rights reserved.</p>
+                    </div>
+                    <div class="col-12 col-md-6 text-md-end">
+                        <ul class="footer-policy-links">
+                            <li><a href="">隱私政策</a></li>
+                            <li><a href="">使用條款</a></li>
+                            <li><a href="">購物指南</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- 回到頂部按鈕 -->
+    <a href="#hero" id="back-to-top" aria-label="回到頂部">
+        <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Slick Carousel 輪播套件 -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            // 初始化 Hero 輪播
+            $('.hero-slider').slick({
+                autoplay: true,
+                autoplaySpeed: 4000,
+                fade: true,
+                arrows: false,
+                dots: false,
+                pauseOnHover: false
+            });
+
+            // Footer 表單驗證
+            $('.footer-form').on('submit', function (e) {
+                e.preventDefault();
+                if (!this.checkValidity()) {
+                    $(this).addClass('was-validated');
+                } else {
+                    alert('感謝訂閱！');
+                    $(this).removeClass('was-validated')[0].reset();
+                }
+            });
+
+            // 回到頂部平滑滾動
+            $('#back-to-top').on('click', function (e) {
+                e.preventDefault();
+                $('html, body').animate({ scrollTop: 0 }, 600);
+            });
+
+        });
+
+        // Loading 畫面：3 秒後淡出
+        $(window).on('load', function () {
+            setTimeout(function () {
+                $('#loader').fadeOut(800, function () {
+                    $('#content').css('display', 'flex');
+                });
+            }, 3000);
+        });
+
+        // 滾動事件：回到頂部按鈕顯示 + 側邊索引高亮
+        $(window).on('scroll', function () {
+            let scrollTop = $(this).scrollTop();
+
+            if (scrollTop > 300) {
+                $('#back-to-top').css('display', 'flex').stop(true, true).fadeIn(300);
+            } else {
+                $('#back-to-top').fadeOut(300);
+            }
+
+            $('.report-section').each(function () {
+                let sectionTop = $(this).offset().top - 100;
+                let sectionId = $(this).attr('id');
+                if (scrollTop >= sectionTop) {
+                    $('#section-nav .section-nav-item').removeClass('active');
+                    $('#section-nav a[href="#' + sectionId + '"]').addClass('active');
+                }
+            });
+            // 熊探頭效果
+            let sectionInfoTop = $('#section-info').offset().top;
+            let sectionInfoBottom = sectionInfoTop + $('#section-info').outerHeight();
+
+            if (scrollTop + $(window).height() > sectionInfoTop + 100 && scrollTop < sectionInfoBottom - 100) {
+                if (!$('#bear-peek').hasClass('is-visible') && !$('#bear-peek').data('timer')) {
+                    let timer = setTimeout(function () {
+                        $('#bear-peek').addClass('is-visible');
+                        $('#bear-peek').removeData('timer');
+                    }, 1000);
+                    $('#bear-peek').data('timer', timer);
+                }
+            } else {
+                clearTimeout($('#bear-peek').data('timer'));
+                $('#bear-peek').removeData('timer');
+                $('#bear-peek').removeClass('is-visible');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
